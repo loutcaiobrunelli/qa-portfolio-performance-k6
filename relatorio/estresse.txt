@@ -1,0 +1,39 @@
+     █ setup
+
+       ✓ setup: usuário criado (201)
+
+     █ Listar produtos
+
+       ✓ produtos: status 200
+       ✓ produtos: retorna lista
+
+     █ Login
+
+       ✓ login: status 200
+       ✓ login: retorna token Bearer
+
+     █ Buscar usuário por ID
+
+       ✓ usuário: status 200
+       ✓ usuário: e-mail confere
+
+   ✓ checks...........................: 100.00% ✓ 15181     ✗ 0   
+     data_received....................: 6.9 MB  49 kB/s
+     data_sent........................: 936 kB  6.6 kB/s
+     group_duration...................: avg=2.13ms   min=0s med=1.46ms   max=98.83ms p(90)=3.7ms   p(95)=5.6ms   
+     http_req_blocked.................: avg=5.8µs    min=0s med=0s       max=10.43ms p(90)=0s      p(95)=0s      
+     http_req_connecting..............: avg=3.26µs   min=0s med=0s       max=6.62ms  p(90)=0s      p(95)=0s      
+   ✓ http_req_duration................: avg=2.01ms   min=0s med=1.4ms    max=98.83ms p(90)=3.38ms  p(95)=5.23ms  
+     ✓ { endpoint:listar_produtos }...: avg=2.26ms   min=0s med=1.64ms   max=55.78ms p(90)=3.33ms  p(95)=5.51ms  
+     ✓ { endpoint:login }.............: avg=1.83ms   min=0s med=1.26ms   max=44.37ms p(90)=3.06ms  p(95)=4.8ms   
+       { expected_response:true }.....: avg=2.01ms   min=0s med=1.4ms    max=98.83ms p(90)=3.38ms  p(95)=5.23ms  
+   ✓ http_req_failed..................: 0.00%   ✓ 0         ✗ 7592
+     http_req_receiving...............: avg=400.79µs min=0s med=383.35µs max=73.6ms  p(90)=828.2µs p(95)=956.78µs
+     http_req_sending.................: avg=11.73µs  min=0s med=0s       max=4.29ms  p(90)=0s      p(95)=0s      
+     http_req_tls_handshaking.........: avg=0s       min=0s med=0s       max=0s      p(90)=0s      p(95)=0s      
+     http_req_waiting.................: avg=1.6ms    min=0s med=999.34µs max=55.78ms p(90)=3.08ms  p(95)=4.99ms  
+     http_reqs........................: 7592    53.864007/s
+     iteration_duration...............: avg=1s       min=1s med=1s       max=1.11s   p(90)=1.01s   p(95)=1.02s   
+     iterations.......................: 2530    17.949939/s
+     vus..............................: 2       min=1       max=30
+     vus_max..........................: 30      min=30      max=30

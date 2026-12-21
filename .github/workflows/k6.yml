@@ -1,0 +1,51 @@
+name: Testes de performance (k6)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '0 11 * * 1'
+  workflow_dispatch:
+    inputs:
+      teste:
+        description: 'Qual teste rodar'
+        required: true
+        default: 'carga'
+        type: choice
+        options: [smoke, carga, estresse]
+
+jobs:
+  k6:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Subir a ServeRest local
+        run: |
+          npx -y serverest@latest --timeout 0 &
+          npx -y wait-on http://localhost:3000/produtos --timeout 60000
+
+      - uses: grafana/setup-k6-action@v1
+
+      - name: Smoke test
+        run: k6 run scripts/smoke.js
+
+      - name: Teste escolhido (manual)
+        if: github.event_name == 'workflow_dispatch' && inputs.teste != 'smoke'
+        run: k6 run scripts/${{ inputs.teste }}.js
+
+      - name: Teste de carga (agendado)
+        if: github.event_name == 'schedule'
+        run: k6 run scripts/carga.js
+
+      - name: Salvar relatórios
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: relatorios-k6
+          path: relatorio/

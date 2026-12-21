@@ -1,0 +1,39 @@
+     █ setup
+
+       ✓ setup: usuário criado (201)
+
+     █ Listar produtos
+
+       ✓ produtos: status 200
+       ✓ produtos: retorna lista
+
+     █ Login
+
+       ✓ login: status 200
+       ✓ login: retorna token Bearer
+
+     █ Buscar usuário por ID
+
+       ✓ usuário: status 200
+       ✓ usuário: e-mail confere
+
+   ✓ checks...........................: 100.00% ✓ 5005      ✗ 0   
+     data_received....................: 2.3 MB  22 kB/s
+     data_sent........................: 309 kB  2.9 kB/s
+     group_duration...................: avg=1.73ms  min=0s      med=1.45ms  max=97.7ms  p(90)=2.16ms   p(95)=2.37ms  
+     http_req_blocked.................: avg=17.19µs min=0s      med=0s      max=35.08ms p(90)=0s       p(95)=0s      
+     http_req_connecting..............: avg=2.45µs  min=0s      med=0s      max=1.07ms  p(90)=0s       p(95)=0s      
+   ✓ http_req_duration................: avg=1.67ms  min=0s      med=1.41ms  max=97.7ms  p(90)=2.13ms   p(95)=2.34ms  
+     ✓ { endpoint:listar_produtos }...: avg=2.03ms  min=697.3µs med=1.89ms  max=51.43ms p(90)=2.37ms   p(95)=2.58ms  
+     ✓ { endpoint:login }.............: avg=1.78ms  min=514.2µs med=1.34ms  max=97.7ms  p(90)=1.76ms   p(95)=1.97ms  
+       { expected_response:true }.....: avg=1.67ms  min=0s      med=1.41ms  max=97.7ms  p(90)=2.13ms   p(95)=2.34ms  
+   ✓ http_req_failed..................: 0.00%   ✓ 0         ✗ 2504
+     http_req_receiving...............: avg=557.3µs min=0s      med=594.2µs max=1.25ms  p(90)=901.58µs p(95)=967.92µs
+     http_req_sending.................: avg=3.41µs  min=0s      med=0s      max=993µs   p(90)=0s       p(95)=0s      
+     http_req_tls_handshaking.........: avg=0s      min=0s      med=0s      max=0s      p(90)=0s       p(95)=0s      
+     http_req_waiting.................: avg=1.11ms  min=0s      med=655.4µs max=97.34ms p(90)=1.83ms   p(95)=1.97ms  
+     http_reqs........................: 2504    23.699168/s
+     iteration_duration...............: avg=1s      min=1s      med=1s      max=1.11s   p(90)=1s       p(95)=1s      
+     iterations.......................: 834     7.893413/s
+     vus..............................: 1       min=1       max=10
+     vus_max..........................: 10      min=10      max=10

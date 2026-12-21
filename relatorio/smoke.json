@@ -1,0 +1,352 @@
+{
+  "root_group": {
+    "name": "",
+    "path": "",
+    "id": "d41d8cd98f00b204e9800998ecf8427e",
+    "groups": [
+      {
+        "groups": [],
+        "checks": [
+          {
+            "id": "efd0c59eeabc9320a3339d4fed2a025f",
+            "passes": 1,
+            "fails": 0,
+            "name": "setup: usuário criado (201)",
+            "path": "::setup::setup: usuário criado (201)"
+          }
+        ],
+        "name": "setup",
+        "path": "::setup",
+        "id": "5c0f8025f7e0b6654089e5b00e950f1a"
+      },
+      {
+        "id": "b498155bda13bc81a74f4293fa53aeec",
+        "groups": [],
+        "checks": [
+          {
+            "name": "produtos: status 200",
+            "path": "::Listar produtos::produtos: status 200",
+            "id": "3b1f0560db597cd17a117bf0c5efd0c4",
+            "passes": 30,
+            "fails": 0
+          },
+          {
+            "path": "::Listar produtos::produtos: retorna lista",
+            "id": "ddb94374d3fb07447ebeb7529afda609",
+            "passes": 30,
+            "fails": 0,
+            "name": "produtos: retorna lista"
+          }
+        ],
+        "name": "Listar produtos",
+        "path": "::Listar produtos"
+      },
+      {
+        "groups": [],
+        "checks": [
+          {
+            "name": "login: status 200",
+            "path": "::Login::login: status 200",
+            "id": "249c9932f5f653e43107a3824715be1c",
+            "passes": 30,
+            "fails": 0
+          },
+          {
+            "name": "login: retorna token Bearer",
+            "path": "::Login::login: retorna token Bearer",
+            "id": "efa4fb8282b332aaa0ac8e589a9312a6",
+            "passes": 30,
+            "fails": 0
+          }
+        ],
+        "name": "Login",
+        "path": "::Login",
+        "id": "3be6f351497d03a0d837b765965c8d50"
+      },
+      {
+        "checks": [
+          {
+            "name": "usuário: status 200",
+            "path": "::Buscar usuário por ID::usuário: status 200",
+            "id": "c7a00b02081a42f194b8350629718fa8",
+            "passes": 30,
+            "fails": 0
+          },
+          {
+            "name": "usuário: e-mail confere",
+            "path": "::Buscar usuário por ID::usuário: e-mail confere",
+            "id": "ddb67b2f2c12986eca1bb3f47c9cf8ba",
+            "passes": 30,
+            "fails": 0
+          }
+        ],
+        "name": "Buscar usuário por ID",
+        "path": "::Buscar usuário por ID",
+        "id": "e95038021befbae73fef6749d95870d6",
+        "groups": []
+      }
+    ],
+    "checks": []
+  },
+  "options": {
+    "summaryTrendStats": [
+      "avg",
+      "min",
+      "med",
+      "max",
+      "p(90)",
+      "p(95)"
+    ],
+    "summaryTimeUnit": "",
+    "noColor": true
+  },
+  "state": {
+    "isStdOutTTY": false,
+    "isStdErrTTY": false,
+    "testRunDurationMs": 30360.0317
+  },
+  "metrics": {
+    "data_sent": {
+      "contains": "data",
+      "values": {
+        "count": 11443,
+        "rate": 376.9100148864469
+      },
+      "type": "counter"
+    },
+    "group_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "med": 1.8752,
+        "max": 44.1187,
+        "p(90)": 2.8121100000000028,
+        "p(95)": 6.753189999999985,
+        "avg": 3.1858233333333343,
+        "min": 1.1224
+      }
+    },
+    "http_req_tls_handshaking": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 0,
+        "min": 0,
+        "med": 0,
+        "max": 0,
+        "p(90)": 0,
+        "p(95)": 0
+      }
+    },
+    "http_req_receiving": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 0.5164543478260869,
+        "min": 0,
+        "med": 0.5264500000000001,
+        "max": 1.0266,
+        "p(90)": 0.94671,
+        "p(95)": 0.98065
+      }
+    },
+    "http_req_sending": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "med": 0,
+        "max": 42.0894,
+        "p(90)": 0,
+        "p(95)": 0,
+        "avg": 0.7396728260869565,
+        "min": 0
+      }
+    },
+    "vus": {
+      "values": {
+        "value": 1,
+        "min": 1,
+        "max": 1
+      },
+      "type": "gauge",
+      "contains": "default"
+    },
+    "http_req_failed": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 92
+      },
+      "thresholds": {
+        "rate<0.01": {
+          "ok": true
+        }
+      }
+    },
+    "http_req_connecting": {
+      "values": {
+        "max": 1.1002,
+        "p(90)": 0,
+        "p(95)": 0,
+        "avg": 0.024185869565217396,
+        "min": 0,
+        "med": 0
+      },
+      "type": "trend",
+      "contains": "time"
+    },
+    "http_req_duration{expected_response:true}": {
+      "contains": "time",
+      "values": {
+        "p(95)": 10.883110000000011,
+        "avg": 3.694623913043478,
+        "min": 0.5172,
+        "med": 1.87,
+        "max": 54.9201,
+        "p(90)": 3.154760000000002
+      },
+      "type": "trend"
+    },
+    "iteration_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 1004.6952,
+        "med": 1006.1756,
+        "max": 1047.8844,
+        "p(90)": 1020.78735,
+        "p(95)": 1036.3943749999999,
+        "avg": 1009.9289766666665
+      }
+    },
+    "http_req_duration{endpoint:login}": {
+      "contains": "time",
+      "values": {
+        "max": 43.1183,
+        "p(90)": 3.300780000000015,
+        "p(95)": 14.706214999999991,
+        "avg": 3.9634999999999994,
+        "min": 1.3133,
+        "med": 1.7316500000000001
+      },
+      "thresholds": {
+        "p(95)<1000": {
+          "ok": true
+        }
+      },
+      "type": "trend"
+    },
+    "http_req_blocked": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 0.030035869565217393,
+        "min": 0,
+        "med": 0,
+        "max": 1.1191,
+        "p(90)": 0,
+        "p(95)": 0
+      }
+    },
+    "vus_max": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "value": 1,
+        "min": 1,
+        "max": 1
+      }
+    },
+    "checks": {
+      "thresholds": {
+        "rate>0.99": {
+          "ok": true
+        }
+      },
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 1,
+        "passes": 181,
+        "fails": 0
+      }
+    },
+    "http_req_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 3.154760000000002,
+        "p(95)": 10.883110000000011,
+        "avg": 3.694623913043478,
+        "min": 0.5172,
+        "med": 1.87,
+        "max": 54.9201
+      },
+      "thresholds": {
+        "p(95)<800": {
+          "ok": true
+        }
+      }
+    },
+    "http_reqs": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 92,
+        "rate": 3.030299866254751
+      }
+    },
+    "http_req_waiting": {
+      "contains": "time",
+      "values": {
+        "avg": 2.4384967391304344,
+        "min": 0.5064,
+        "med": 1.5186,
+        "max": 41.231,
+        "p(90)": 2.4985600000000012,
+        "p(95)": 5.367560000000015
+      },
+      "type": "trend"
+    },
+    "http_req_duration{endpoint:listar_produtos}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 3.633353333333333,
+        "min": 1.6966,
+        "med": 2.2997,
+        "max": 41.5633,
+        "p(90)": 3.18513,
+        "p(95)": 3.274425
+      },
+      "thresholds": {
+        "p(95)<800": {
+          "ok": true
+        }
+      }
+    },
+    "data_received": {
+      "contains": "data",
+      "values": {
+        "count": 83656,
+        "rate": 2755.464843602255
+      },
+      "type": "counter"
+    },
+    "iterations": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 30,
+        "rate": 0.9881412607352449
+      }
+    }
+  },
+  "setup_data": {
+    "email": "k6.1797881949369.475868@teste.com",
+    "id": "gWCv3mPznkiOo67q",
+    "senha": "k6Senha123"
+  }
+}
